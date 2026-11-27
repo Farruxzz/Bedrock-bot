@@ -1,0 +1,55 @@
+{
+  "name": "Bedrock AFK Bot",
+  "bot-account": {
+    "username": "AtlasBot",
+    "offline": true
+  },
+  "server": {
+    "ip": "yourserver.aternos.me",
+    "port": 19132,
+    "version": "",
+    "raknet-backend": "",
+    "version-fallbacks": [
+      "1.26.51",
+      "1.26.45"
+    ]
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": "changeme"
+    },
+    "chat-messages": {
+      "enabled": true,
+      "repeat-delay": 120,
+      "messages": [
+        "AFK bot online",
+        "Keeping the server alive"
+      ]
+    },
+    "auto-reconnect-delay": 3000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "look-around": {
+      "enabled": true,
+      "interval": 5000
+    },
+    "swing-arm": {
+      "enabled": true,
+      "interval": 15000
+    },
+    "walk": {
+      "enabled": true,
+      "interval": 20000,
+      "duration": 600
+    },
+    "jump": {
+      "enabled": true,
+      "interval": 12000
+    }
+  },
+  "chat": {
+    "respond": true
+  }
+}
