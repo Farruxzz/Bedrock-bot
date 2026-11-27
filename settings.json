@@ -5,7 +5,7 @@
     "offline": true
   },
   "server": {
-    "ip": "yourserver.aternos.me",
+    "ip": "RivalStars.aternos.me",
     "port": 19132,
     "version": "",
     "raknet-backend": "",
